@@ -1,13 +1,13 @@
 cask "pi-desktop" do
-  version "0.23.0"
+  version "0.24.0"
 
   on_arm do
-    sha256 "839c503362dd74833894337afbd1490db3fd6a2a57ced31069c67130c70be26f"
+    sha256 "d2988f9b4d57c7945e802d21c37bc2cc938c488a71bec4eeee5809a71f1091e5"
 
     url "https://github.com/vastsa/PI-Desktop/releases/download/v#{version}/PI-Desktop-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "aeeb6f4201dfdc4c715fd2ec357de9208454a5fe0fe805ae655c590b75b59c8d"
+    sha256 "aa1c36f5a4db01b3b40c7166111717ef376f52bf7820719dfdeacad50297937d"
 
     url "https://github.com/vastsa/PI-Desktop/releases/download/v#{version}/PI-Desktop-#{version}-x64.dmg"
   end
