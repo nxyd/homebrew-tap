@@ -1,6 +1,6 @@
 cask "moomoo" do
-  version "16.43.27908"
-  sha256 "b2fedb4fc3064e7f9dbb7e9c86fdf4bbf448456004ec5af6b25e92a4b216f838"
+  version "16.44.28008"
+  sha256 "9c2c47f172d59c0e11ddb22bf064f324041c811c8d9529448c8c23e880f8e7e1"
 
   url "https://softwaredownload.futustatic.com/moomoo_desktop_#{version}_Website.dmg"
   name "moomoo"
