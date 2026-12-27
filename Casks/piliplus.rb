@@ -1,6 +1,6 @@
 cask "piliplus" do
-  version "2.2.2,5717,2.2.2-pre"
-  sha256 "da656ec76c2841f8f677c1414e8d8ba8f19e7ecc345dd24c294dfed1792aa020"
+  version "2.2.2,5726,2.2.2-pre2"
+  sha256 "44006458fc2f385736e172db8f863e8875aafd173ddcb3f7ad74455ee461d88c"
 
   url "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/#{version.csv.third}/PiliPlus_macos_#{version.csv.first}+#{version.csv.second}.dmg"
   name "PiliPlus"
